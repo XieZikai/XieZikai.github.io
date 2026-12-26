@@ -1,28 +1,26 @@
 ---
-layout: profiles
+layout: page
 permalink: /people/
 title: people
-description: members of the lab or group
+description: Students I co-supervise with Prof. Linjiang Chen
 nav: true
-nav_order: 7
-
-profiles:
-  # if you want to include more than one profile, just replicate the following block
-  # and create one content file for each profile inside _pages/
-  - align: right
-    image: prof_pic.jpg
-    content: about_einstein.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p>555 your office number</p>
-      <p>123 your address street</p>
-      <p>Your City, State 12345</p>
-  - align: left
-    image: prof_pic.jpg
-    content: about_einstein.md
-    image_circular: false # crops the image to make it circular
-    more_info: >
-      <p>555 your office number</p>
-      <p>123 your address street</p>
-      <p>Your City, State 12345</p>
+nav_order: 3
 ---
+
+## Benchmarking scientific agents on open-ended chemistry problems
+
+**Tao Xu** (MSc student)
+
+Developing open-ended chemistry tasks with executable xTB-based evaluation to benchmark scientific agents.
+
+## Agentic reinforcement learning for dynamic context management
+
+**Yingkai Sun** (PhD student) and **Ziwen Zhou** (MSc student)
+
+Training a context-management system to use Git-inspired branch, merge, and rebase operations in long-horizon interactions with language models.
+
+## Optimization-based machine unlearning
+
+**Ziming Wang** (MSc student)
+
+Investigating data partitioning objectives to improve gradient-based approximations for machine unlearning.

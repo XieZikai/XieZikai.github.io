@@ -104,7 +104,7 @@ pagination:
   <ul class="post-list">
 
     {% if page.pagination.enabled %}
-      {% assign postlist = paginator.posts %}
+      {% assign postlist = paginator.posts | default: site.posts %}
     {% else %}
       {% assign postlist = site.posts %}
     {% endif %}
@@ -185,6 +185,8 @@ pagination:
 {% endif %}
     </li>
 
+    {% else %}
+    <li>No posts yet.</li>
     {% endfor %}
 
   </ul>

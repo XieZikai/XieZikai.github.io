@@ -2,31 +2,23 @@
 layout: about
 title: about
 permalink: /
-subtitle: <a href='#'>Affiliations</a>. Address. Contacts. Motto. Etc.
+subtitle: Postdoctoral Researcher, University of Science and Technology of China
 
 profile:
   align: right
-  image: prof_pic.jpg
-  image_circular: false # crops the image to make it circular
-  more_info: >
-    <p>555 your office number</p>
-    <p>123 your address street</p>
-    <p>Your City, State 12345</p>
+  image: zikai-xie.jpg
+  image_circular: false
 
-selected_papers: true # includes a list of papers marked as "selected={true}"
-social: true # includes social icons at the bottom of the page
+selected_papers: true
+social: true
 
 announcements:
-  enabled: true # includes a list of news items
-  scrollable: true # adds a vertical scroll bar if there are more than 3 news items
-  limit: 5 # leave blank to include all the news in the `_news` folder
+  enabled: false
 
 latest_posts:
-  enabled: true
-  scrollable: true # adds a vertical scroll bar if there are more than 3 new posts items
-  limit: 3 # leave blank to include all the blog posts
+  enabled: false
 ---
 
-I'm currently a PostDoc research fellow in the Precision and Intelligence Chemistry Laboratory at University of Science and Technology of China, in collaboration with Prof. Linjiang Chen and Prof. Jun Jiang (started from 2025). Before this, I received my B.S. degree in Statistics and Finance from University of Science and Technology of China (2013-2017), then M.S. degree in Information Technology from University of Melbourne, working with Prof. Timothy Miller on Explainable AI (2018-2019). After that, I went to Prof. Andrew I. Cooper's group, University of Liverpool for my PhD's degree, working on AI methodologies for chemistry (2021-2024). 
+I am a postdoctoral researcher in the Key Laboratory of Precision and Intelligent Chemistry at the University of Science and Technology of China (USTC), where I work with Professors Linjiang Chen and Jun Jiang. I develop data-efficient methods for chemical discovery, with a focus on Bayesian optimization, scientific agents based on large language models, and AI-guided experimentation. My work spans molecular and materials discovery, reaction optimization, and autonomous scientific reasoning.
 
-My research interests lie mainly on AI methodology and AI for chemistry applications. For AI methodology, I mainly work on Bayesian optimization and LLM agentic systems. 
+I received my PhD in Chemistry from the University of Liverpool (2021–2024), where I worked with Prof. Andrew I. Cooper on AI methods for chemistry. I previously earned an MSc in Information Technology from the University of Melbourne (2018–2019), working with Prof. Timothy Miller on explainable AI, and a bachelor's degree in Statistics and Finance from USTC (2013–2017).
