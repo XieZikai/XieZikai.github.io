@@ -1,0 +1,56 @@
+---
+---
+
+@charset "utf-8";
+
+// Load the al-folio core styles before applying this site's palette.
+@use "variables" with (
+  $max-content-width: {{site.max_width | default: "930px"}}
+);
+@use "themes";
+@use "layout";
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+:root {
+  --site-navy: #112b4b;
+  --site-navy-dark: #0b1b30;
+  --site-blue-light: #a3c9fc;
+  --global-theme-color: var(--site-navy);
+  --global-hover-color: var(--site-navy);
+}
+
+html[data-theme="dark"] {
+  --global-bg-color: var(--site-navy-dark);
+  --global-card-bg-color: var(--site-navy);
+  --global-theme-color: var(--site-blue-light);
+  --global-hover-color: var(--site-blue-light);
+  --global-hover-text-color: var(--site-navy-dark);
+  --global-text-color-light: #adbbcf;
+  --global-divider-color: #314765;
+}
+
+#navbar {
+  --global-bg-color: var(--site-navy);
+  --global-text-color: #f4f8ff;
+  --global-theme-color: var(--site-blue-light);
+  --global-hover-color: var(--site-blue-light);
+  --global-hover-text-color: var(--site-navy);
+  --global-divider-color: #314765;
+  opacity: 1;
+}
+
+footer.fixed-bottom {
+  --global-footer-bg-color: var(--site-navy);
+  --global-footer-text-color: #e0e9f6;
+  --global-footer-link-color: #fff;
+  --global-theme-color: var(--site-blue-light);
+}
