@@ -3,12 +3,30 @@
 | 内容                                  | 修改位置                                                                                         |
 | ------------------------------------- | ------------------------------------------------------------------------------------------------ |
 | 首页简介、单位、头像                  | [`_pages/about.md`](../_pages/about.md)                                                          |
+| 首页 News                             | [`_news/`](../_news/)                                                                            |
 | 公开邮箱、Google Scholar、CV 下载入口 | [`_data/socials.yml`](../_data/socials.yml)                                                      |
 | 博客文章                              | [`_posts/`](../_posts/)                                                                          |
 | Publications 和首页精选论文           | [`_bibliography/papers.bib`](../_bibliography/papers.bib)                                        |
 | People                                | [`_pages/profiles.md`](../_pages/profiles.md)                                                    |
 | CV 网页及 PDF                         | [`_pages/cv.md`](../_pages/cv.md)、[`assets/pdf/CV-XieZikai.pdf`](../assets/pdf/CV-XieZikai.pdf) |
 | 深蓝色配色                            | [`assets/css/main.scss`](../assets/css/main.scss)                                                |
+
+## 添加首页 News
+
+在 `_news/` 里给每条动态建一个独立的 Markdown 文件，例如 `paper-announcement.md`。修改头部的 `date` 就能改显示日期，第二条 `---` 以下是正文，可以加 Markdown 链接。
+
+```markdown
+---
+layout: post
+date: 2026-01-22
+inline: true
+related_posts: false
+---
+
+Our new paper is available online.
+```
+
+首页会按日期从新到旧显示动态，内容超过方框高度后可以在框内向下滚动。点击 **News** 标题可打开完整列表。仓库里已有一条可参考的 [JACS 论文动态](../_news/pet-glycolysis-jacs.md)。
 
 ## 写一篇 Blog
 

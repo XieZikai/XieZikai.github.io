@@ -54,3 +54,37 @@ footer.fixed-bottom {
   --global-footer-link-color: #fff;
   --global-theme-color: var(--site-blue-light);
 }
+
+.about-news {
+  clear: both;
+  margin-block: 1.5rem;
+}
+
+.about-news h2 a {
+  color: inherit;
+}
+
+.about-news-box {
+  max-block-size: 14rem;
+  overflow-y: auto;
+  scrollbar-gutter: stable;
+  padding: 0.5rem 0.75rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 0.5rem;
+  background-color: var(--global-card-bg-color);
+  overflow-wrap: anywhere;
+
+  &:focus-visible {
+    outline: 2px solid var(--global-theme-color);
+    outline-offset: 2px;
+  }
+
+  .table-responsive {
+    overflow: visible;
+  }
+
+  .table,
+  .news > p:last-child {
+    margin-bottom: 0;
+  }
+}
