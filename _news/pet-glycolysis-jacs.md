@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Our [paper on AI-guided catalyst discovery for PET glycolysis](https://pubs.acs.org/doi/10.1021/jacs.5c20630) was published online in the _Journal of the American Chemical Society_.
+Our [paper on AI-guided catalyst discovery for PET glycolysis](https://pubs.acs.org/doi/10.1021/jacs.5c20630) was published online in the _Journal of the American Chemical Society_ !

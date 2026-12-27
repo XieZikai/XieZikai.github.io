@@ -6,4 +6,4 @@ inline: true
 related_posts: false
 ---
 
-Our [paper on Nonstationary kernel for multi-output BO](https://arxiv.org/abs/2609.32464) was accepted in _ICLR27_!
+Our [paper on Nonstationary kernel for multi-output BO](https://arxiv.org/abs/2609.32464) was accepted in _ICLR27_ !
